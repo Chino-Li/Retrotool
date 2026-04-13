@@ -1,5 +1,4 @@
-# Retrotool
-A tool for collecting user's experience score at retrospective interview.
+# RetroTool
 
 A single-session web app for capturing participant sentiment during retrospective interviews. Facilitators log session metadata, place anchor events on a timeline, and sketch an experience curve.
 
